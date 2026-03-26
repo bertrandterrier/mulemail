@@ -1,0 +1,18 @@
+[package]
+name = "mulemail"
+description = "Mail CLI tool -- mulish style!"
+authors = ["Immanuel Stemmert<mail@immanuelstemmert.de>"]
+readme = "README.md"
+repository = "https://github.com/bertrandterrier/mulemail"
+license = "GPL-2.0"
+license-file = "LICENSE"
+version = "0.1.0"
+edition = "2024"
+publish = false
+keywords = ["mule", "donkey", "mail"]
+categories = [
+    "command-line-utilies",
+    "email"
+]
+
+[dependencies]
