@@ -16,3 +16,7 @@ categories = [
 ]
 
 [dependencies]
+serde = { version = "1.0", features = ["derive"] }
+shellexpand = "3.1"
+thiserror = "2.0"
+toml = "1.1"
